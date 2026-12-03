@@ -47,10 +47,6 @@ export const headerData = {
           href: getPermalink('/centre/cia-mociu'),
         },
         {
-          text: 'Grădinița Socială, Turda',
-          href: getPermalink('/centre/gradi-turda'),
-        },
-        {
           text: 'Programul „Sf. Dimitrie Basarabov"',
           href: getPermalink('/centre/progr-sf-dimitrie'),
         },
@@ -120,7 +116,6 @@ export const footerData = {
         { text: 'CAMS „Sf. Pantelimon"', href: getPermalink('/centre/poli-sf-pantelimon') },
         { text: 'CSS „Acoperământul Maicii Domnului"', href: getPermalink('/centre/css-amd') },
         { text: 'CIA „Sf. Nicolae", Mociu', href: getPermalink('/centre/cia-mociu') },
-        { text: 'Grădinița Socială, Turda', href: getPermalink('/centre/gradi-turda') },
         { text: 'Programul „Sf. Dimitrie Basarabov"', href: getPermalink('/centre/progr-sf-dimitrie') },
       ],
     },
